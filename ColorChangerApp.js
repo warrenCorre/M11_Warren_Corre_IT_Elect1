@@ -25,7 +25,7 @@ const styles = StyleSheet.create({
   title: {
     fontSize: 22,
     fontWeight: 'bold',
-    marginBottom: 20,
+    marginBottom: 19,
     color: 'black',
   },
   buttonContainer: {
