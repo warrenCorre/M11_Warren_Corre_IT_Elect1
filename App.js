@@ -1,25 +1,33 @@
+import CounterApp from './CounterApp';
+import ColorChangerApp from './ColorChangerApp';
 import React from "react";
 import { View, StyleSheet } from "react-native";
-import Comment from "./Comment";
-import ChatInput from "./ChatInput";
+import ColorChangerApp from "./ColorChangerApp";
+import CounterApp from "./CounterApp";
 
 export default function App() {
   return (
-    <View style={styles.container}>
-      {}
-      <View style={styles.commentSection}>
-        <Comment />
-      </View>
+    <>
+      <ColorChangerApp />
+      <CounterApp />
+
+    </>
+    /*<View style={styles.container}>
+      /*{}
+    /*  <View style={styles.commentSection}>
+       /* <Comment />
+     /* </View>
+     
     
-      {}
-      <View style={styles.chatSection}>
-        <ChatInput />
-      </View>
-    </View>
+      /*{}
+     /* <View style={styles.chatSection}>
+      /*  <ChatInput />
+     /* </View>
+   /* </View>
   );
 }
 
-const styles = StyleSheet.create({
+/*const styles = StyleSheet.create({
   container: {
     flex: 1,
     backgroundColor: "#fff",

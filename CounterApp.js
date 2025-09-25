@@ -7,7 +7,7 @@ const CounterApp = () => {
 
   return (
     <View style={styles.container}>
-      <Text style={styles.counterText}>Counter: {count}</Text>
+      <Text style={styles.counterText}>Counters: {count}</Text>
       <View style={styles.buttonContainer}>
         <Button title="Increments" onPress={() => setCount(count + 1)} />
         <Button title="Decrements" onPress={() => setCount(count - 1)} />
