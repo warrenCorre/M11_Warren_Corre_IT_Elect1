@@ -31,7 +31,7 @@ const ChatInput = () => {
       <View style={styles.container}>
         <TextInput
           style={styles.input}
-          placeholder="Bb"
+          placeholder="Aa"
           value={message}
           onChangeText={setMessage}
           onSubmitEditing={handleSend}

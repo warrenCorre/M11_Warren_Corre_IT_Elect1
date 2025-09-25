@@ -10,6 +10,7 @@ export default function App() {
       <View style={styles.commentSection}>
         <Comment />
       </View>
+     
     
       {}
       <View style={styles.chatSection}>
