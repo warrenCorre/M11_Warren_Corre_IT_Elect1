@@ -42,7 +42,7 @@ export default function Comment() {
           onChangeText={setNewComment}
         />
         <TouchableOpacity style={styles.sendBtn} onPress={addComment}>
-          <Text style={styles.sendText}>Send</Text>
+          <Text style={styles.sendText}>Sends</Text>
         </TouchableOpacity>
       </View>
     </View>
